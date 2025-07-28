@@ -1,12 +1,12 @@
 # Inhaltsverzeichnis
 1. [Was ist ManagerX?](#was-ist-managerx)
 2. [Alle unsere Commands](#commands)
-- 2.1 [Fun]()
-- 2.2 [Information]
-- 2.3 [Levelsystem]
-- 2.4 [Moderation]
-- 2.5 [Servermanagent]
-- 2.6 [TempVC]
+- 2.1 [Fun](#fun)
+- 2.2 [Information](#information)
+- 2.3 [Levelsystem](#levelsystem)
+- 2.4 [Moderation](#moderation)
+- 2.5 [Servermanagent](#servermanagent)
+- 2.6 [TempVC](#tempvc)
 # Was ist ManagerX?
 ManagerX ist ein vielseitiger Discord-Bot, der sowohl Spaß- als auch Moderationsfunktionen bietet. 
 
