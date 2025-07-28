@@ -50,11 +50,16 @@ Er unterstützt dich dabei, deinen Server zu verwalten, zu organisieren und mit 
 | /antispam logs [limit] | Zeige Anti-Spam-Logs an. |
 | /antispam clear | Lösche alle Anti-Spam-Logs für diesen Server. |
 | /antispam whitelist [user] | Füge einen Benutzer zur Whitelist hinzu. |
-| /antispam disable | Deaktiviere das Anti-Spam-System |
-| /ban [member] [reason] [delete_messages] | Bannt ein Mitglied vom Server |
-| /kick [member] [reason] | Kickt ein Mitglied vom Server |
-| /timeout [member] [duration] |  |
-|||
-|||
-|||
-|||
+| /antispam disable | Deaktiviere das Anti-Spam-System. |
+| /ban [member] [reason] [delete_messages] | Bannt ein Mitglied vom Server. |
+| /kick [member] [reason] | Kickt ein Mitglied vom Server. |
+| /timeout [member] [duration] | Verstzt ein Mitglied in Timeout. |
+| /untimeout [member] [reason] | Hebt Timeout auf. |
+| /votekick [member] [reason] | Mache ein Votekick. |
+| /slowmode [time] [reason] | Setze ein Slowmode. |
+| /notes add [user] [content] | Speichere eine Notiz für einen User. |
+| /notes list [user] | Zeige alle Notizen eines Users an. |
+| /notes delete [user] [note_id] | Lösche eine Notiz eines User. |
+| /warn [user] [reason ] | Verwarne einen Nutzer. |
+| /warnings [user] | Zeige alle Warns an. |
+| /unwarn [user] [warn_id] | Unwarn einen Nutzer. |
