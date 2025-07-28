@@ -51,5 +51,10 @@ Er unterstützt dich dabei, deinen Server zu verwalten, zu organisieren und mit 
 | /antispam clear | Lösche alle Anti-Spam-Logs für diesen Server. |
 | /antispam whitelist [user] | Füge einen Benutzer zur Whitelist hinzu. |
 | /antispam disable | Deaktiviere das Anti-Spam-System |
+| /ban [member] [reason] [delete_messages] | Bannt ein Mitglied vom Server |
+| /kick [member] [reason] | Kickt ein Mitglied vom Server |
+| /timeout [member] [duration] |  |
+|||
+|||
 |||
 |||
