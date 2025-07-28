@@ -63,3 +63,31 @@ Er unterstützt dich dabei, deinen Server zu verwalten, zu organisieren und mit 
 | /warn [user] [reason ] | Verwarne einen Nutzer. |
 | /warnings [user] | Zeige alle Warns an. |
 | /unwarn [user] [warn_id] | Unwarn einen Nutzer. |
+
+### Serververwaltung
+| Command   | Bescheibung   | 
+|------------|------------|
+| /autodelete setup [channel] [duration] [exelude_pinned] [exclude_bots] | Richte AutoDelete für einen Kanal ein. |
+| /autodelete list | Zeigt alle aktiven AutoDelete-Kanäl. |
+| /autodelete remove [channel] | löscht einen Kanal vom Autodelete. |
+| /autodelete stats [channel] | Zeigt Stats an von einen Kanal. |
+| /autodelete test [channel] | Testet die AutoDelete Funktion für einen Kanal. |
+| /globchat_setup [channel] | Richte den Globalchat ein. |
+| /globalchat_remove | deaktivere den Globalchat |
+| /globalchat_stats | Globalchat Stats. |
+| /globalchat_settings [filter_enabled] [nsfw_filter] [embed_color] [max-message_length] | Globalchat Einstellung. |
+| /setlogchannel [channel] [log_type] | Richtige das Loggingmodul ein. |
+| /removelogchannel [log_type] | lösch das Loggingtype. |
+| /logstatus | Zeigt die Log-Einstellung. |
+| /stats | Server Aktivitäts Stats. |
+| /globlalstats | Globale Level & Erfolge. |
+| /leaderboard [type] | Rangliste. |
+| /achievements | Erfolge. |
+| /stats_info | bekomme infos. |
+
+### tempvc
+| Command   | Bescheibung   | 
+|------------|------------|
+| /create [creator_channel] [category] | Erstelle ein VC-Erstellungsystem. |
+| /remove | Lösche das System. |
+| /settings | Zeige die aktuellen TempVC Einstellung. |
