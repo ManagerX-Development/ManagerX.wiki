@@ -18,12 +18,38 @@ Er unterstützt dich dabei, deinen Server zu verwalten, zu organisieren und mit 
 | Command   | Bescheibung   | 
 |------------|------------|
 | /connect4 [user]  | Starte ein 4 Gewinnt Spiel mit jemandem!   | 
-| /joke | Bekomme ein random joke |
+| /joke | Bekomme ein random joke. |
 | /tictactoe [user] | Starte ein Tic Tac Toe Spiel mit jemandem! |
-| /weather [city] | Bekomme das Wetter für diese Tag |
-| /wikipedia [suchbegriff] [sprache] | 🔍 Durchsuche Wikipedia nach Artikeln und Informationen |
-| /wikisearch [suchbegriff] [anzahl] [sprache] | 🔍 Erweiterte Wikipedia-Suche mit mehreren Ergebnissen |
-| /wikirand [sprache] | 🎲 Zeige einen zufälligen Wikipedia-Artikel |
-| /wikistats | 📊 Zeige Bot-Statistiken und Wikipedia-Informationen |
-| /wikicategory [kategorie] [sprache] | 📂 Durchsuche Wikipedia-Kategorien |
-| /wikicache [aktion] | 🗑️ Cache-Management (nur für Administratoren) |
+| /weather [city] | Bekomme das Wetter für diese Stadt. |
+| /wikipedia [suchbegriff] [sprache] | 🔍 Durchsuche Wikipedia nach Artikeln und Informationen. |
+| /wikisearch [suchbegriff] [anzahl] [sprache] | 🔍 Erweiterte Wikipedia-Suche mit mehreren Ergebnissen. |
+| /wikirand [sprache] | 🎲 Zeige einen zufälligen Wikipedia-Artikel. |
+| /wikistats | 📊 Zeige Bot-Statistiken und Wikipedia-Informationen. |
+| /wikicategory [kategorie] [sprache] | 📂 Durchsuche Wikipedia-Kategorien. |
+| /wikicache [aktion] | 🗑️ Cache-Management (nur für Administratoren). |
+
+### Information
+| Command   | Bescheibung   | 
+|------------|------------|
+| /serverinfos | Zeigt Discord-Server Informationen an. |
+| /userinfo [user] | Zeigt Informationen über den Benutzer an. |
+
+### Levelsystem
+| Command   | Bescheibung   | 
+|------------|------------|
+| /lleaderboard | Zeigt das Server-Leaderboard. |
+| /profil [user] | Zeigt dein Profil oder das eines anderen Users. |
+
+### Moderation
+| Command   | Bescheibung   | 
+|------------|------------|
+| /antispam setup [log_channel] [max_messages] [time_frame] | Richte das Anti-Spam-System ein. |
+| /antispam set [max_messages] [time_frame] | Ändere Anti-Spam-Parameter. |
+| /antispam log-channel [log_channel] | Ändere den Log Channel. |
+| /antispam view | Zeige aktuelle Anti-Spam-Einstellungen an. |
+| /antispam logs [limit] | Zeige Anti-Spam-Logs an. |
+| /antispam clear | Lösche alle Anti-Spam-Logs für diesen Server. |
+| /antispam whitelist [user] | Füge einen Benutzer zur Whitelist hinzu. |
+| /antispam disable | Deaktiviere das Anti-Spam-System |
+|||
+|||
