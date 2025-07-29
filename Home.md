@@ -127,3 +127,21 @@ Unser Bot bietet viele Funktionen in folgenden Bereichen:
 | `/create [creator_channel] [category]` | Erstellt ein System für temporäre Voice-Channels. |
 | `/remove` | Entfernt das TempVC-System. |
 | `/settings` | Zeigt die aktuellen TempVC-Einstellungen. |
+
+
+# Einrichtung
+Folge diesen Schritten, um den Bot auf deinem Server einzurichten:
+1. **Installiere die notwendigen Programme:**  
+   - Lade dir [PyCharm](https://www.jetbrains.com/pycharm/download/?section=windows) herunter – eine Entwicklungsumgebung für Python.  
+   - Lade dir [Python](https://www.python.org/downloads/) herunter – die Programmiersprache, die der Bot nutzt. 
+   - Lade dir [Git](https://git-scm.com/downloads) herunter - für Repositories klonen. 
+2.
+Dann führe diesen Git Command aus im Terminal
+```bash
+git clone https://github.com/Oppro-net-Development/ManagerX.git
+``` 
+
+Dann laden sie die Librays runter mit diesen command
+```bash
+pip install -r req.txt
+```
