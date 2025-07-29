@@ -64,9 +64,15 @@ Unser Bot bietet viele Funktionen in folgenden Bereichen:
 
 | Command | Beschreibung |
 |--------|--------------|
-| `/lleaderboard` | Zeigt das Server-Leaderboard. |
-| `/profil [user]` | Zeigt dein Profil oder das eines anderen Users. |
-
+| `/levelsystem leaderboard` | Zeigt das Server-Leaderboard. |
+| `/levelsystem profil [user]` | Zeigt dein Profil oder das eines anderen Users. |
+| `/levelsystem enable`| Aktiviert das Levelsystem. |
+| `/levelsystem disable` | Deaktiviert das Levelsystem. |
+| `/levelsystem status` | Zeige den Status des Levelsystem. |
+| `/levelrole add [level] [role]` | Fügt eine Level Rolle hinzu. |
+| `/levelrole edit [level] [neu_rolle]` | Bearbeitet eine bestehende Level-Rolle. |
+| `/levelrole remove [level]` | Entfernt eine Level-Rolle. |
+| `/levelrole list` | Zeigt alle konfigurierten Level-Rollen. |
 ---
 
 ## 🛠️ Moderation
